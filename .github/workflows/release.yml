@@ -10,15 +10,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: Assemble APK from parts and verify
         run: |
-          cat parts/part-* > huda-1080-store.apk
-          ls -la huda-1080-store.apk
-          echo "46d93e5ba759861a2cd21d0f73396d85a56dd4ae5a17b87ec4623a86007711cf  huda-1080-store.apk" | sha256sum -c -
+          cat parts/part-* > huda-3.2-1080-store.apk
+          ls -la huda-3.2-1080-store.apk
+          echo "cf4f8991da6700245f65231dfd0d908c6dd085525c93ef8fbe56ded7d3938fe6  huda-3.2-1080-store.apk" | sha256sum -c -
       - name: Create release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.1-1080
-          name: Huda 3.1-1080 — هدى
+          tag_name: v3.2-1080
+          name: Huda 3.2-1080 — هدى
           body: |
             هدى — مواقيت الصلاة والمصحف الكامل بلا إنترنت، أذكار وقبلة.
-            SHA-256: 46d93e5ba759861a2cd21d0f73396d85a56dd4ae5a17b87ec4623a86007711cf
-          files: huda-1080-store.apk
+            SHA-256: cf4f8991da6700245f65231dfd0d908c6dd085525c93ef8fbe56ded7d3938fe6
+          files: huda-3.2-1080-store.apk
